@@ -5612,10 +5612,6 @@
 		(uuid "ff10e574-c4df-4821-b270-3c4c004d6fb7")
 	)
 	(no_connect
-		(at 111.76 81.28)
-		(uuid "31eafc97-de87-43a9-b97b-674aafc52fcf")
-	)
-	(no_connect
 		(at 111.76 104.14)
 		(uuid "397eb34f-46b1-468f-ad3e-cca855918352")
 	)
@@ -6866,6 +6862,30 @@
 		(uuid "0c4c122b-3704-4a58-b5d4-4c25830f1b03")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 158.1839 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "CS_ADXL"
+		(shape input)
+		(at 111.76 81.28 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "0ffa54d0-df2d-4e75-9219-7b828aef661a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 100.7315 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8934,6 +8954,61 @@
 				)
 			)
 		)
+		(property "LCSC" "C15771"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "771-PESD5V0S1UL315"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DigiKey" "1727-3952-1-ND"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "PESD5V0S1UL,315"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" "Nexperia"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "4df8ab66-a31d-4b81-be41-44359d6e301b")
 		)
@@ -9466,7 +9541,7 @@
 				)
 			)
 		)
-		(property "Value" "1uF"
+		(property "Value" "1uF 25V"
 			(at 142.494 41.402 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9498,7 +9573,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "Unpolarized capacitor 25V X5R"
 			(at 139.7 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -9509,7 +9584,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "490-GRM155R61C105KA12DCT-ND"
+		(property "DigiKey" "1276-3063-1-ND"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -9520,7 +9595,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "81-GRM155R61C105KA2D"
+		(property "Mouser Part Number" "187-CL05A105KA5NQNC"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -9531,7 +9606,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" "Murata Electronics"
+		(property "Manufacturer_Name" "Samsung Electro-Mechanics"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -9542,7 +9617,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "GRM155R61C105KA12D"
+		(property "Manufacturer_Part_Number" "CL05A105KA5NQNC"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -10454,6 +10529,61 @@
 				)
 			)
 		)
+		(property "LCSC" "C466246"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "611-PTS810SJM250SMTR"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DigiKey" "CKN10402CT-ND"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "PTS810SJM250SMTRLFS"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" "C&K"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "4432abe7-8b40-45dd-a4ad-e6fd28941a3f")
 		)
@@ -10527,6 +10657,61 @@
 		)
 		(property "Description" "Generic connectable mounting pin connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)"
 			(at 241.3 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C160405"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "306-M06BSRSSTBLFSNPP"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DigiKey" "455-SM06B-SRSS-TBCT-ND"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "SM06B-SRSS-TB(LF)(SN)"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" "JST"
+			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

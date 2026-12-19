@@ -1,0 +1,3 @@
+cargo:rustc-link-search=/var/home/bestsage/Documents/Larpotron/firmware/target/debug/build/defmt/9e141d153ed88839/out
+cargo:rustc-check-cfg=cfg(c_variadic)
+cargo:rustc-check-cfg=cfg(no_cas)

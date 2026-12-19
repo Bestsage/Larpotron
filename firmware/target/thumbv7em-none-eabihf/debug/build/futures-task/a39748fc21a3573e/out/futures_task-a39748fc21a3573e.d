@@ -1,0 +1,8 @@
+/var/home/bestsage/Documents/Larpotron/firmware/target/thumbv7em-none-eabihf/debug/build/futures-task/a39748fc21a3573e/out/futures_task-a39748fc21a3573e.d: /var/home/bestsage/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-task-0.3.34/src/lib.rs /var/home/bestsage/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-task-0.3.34/src/spawn.rs /var/home/bestsage/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-task-0.3.34/src/future_obj.rs /var/home/bestsage/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-task-0.3.34/src/noop_waker.rs
+
+/var/home/bestsage/Documents/Larpotron/firmware/target/thumbv7em-none-eabihf/debug/build/futures-task/a39748fc21a3573e/out/libfutures_task-a39748fc21a3573e.rmeta: /var/home/bestsage/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-task-0.3.34/src/lib.rs /var/home/bestsage/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-task-0.3.34/src/spawn.rs /var/home/bestsage/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-task-0.3.34/src/future_obj.rs /var/home/bestsage/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-task-0.3.34/src/noop_waker.rs
+
+/var/home/bestsage/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-task-0.3.34/src/lib.rs:
+/var/home/bestsage/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-task-0.3.34/src/spawn.rs:
+/var/home/bestsage/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-task-0.3.34/src/future_obj.rs:
+/var/home/bestsage/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-task-0.3.34/src/noop_waker.rs:

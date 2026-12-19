@@ -321,6 +321,370 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Custom:ADXL372BCCZ-RL"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at -12.7 13.335 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Value" "ADXL372BCCZ-RL"
+				(at -12.7 -20.32 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Footprint" "ADXL372BCCZ-RL:PQFN50P322X300X114-16N"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Datasheet" "https://analytics.oemsecrets.com/main.php?p=ADXL372BCCZ-RL&m=Analog%20Devices&q=3661&n=Newark&table=api&media=datasheet&source=snapeda&event_link=http%3A%2F%2Fwww.farnell.com%2Fdatasheets%2F4097459.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Description" "Micropower, 3-Axis, ±200 g Digital Output, MEMS"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "DATASHEET_URL" "https://analytics.oemsecrets.com/main.php?p=ADXL372BCCZ-RL&m=Analog%20Devices&q=3661&n=Newark&table=api&media=datasheet&source=snapeda&event_link=http%3A%2F%2Fwww.farnell.com%2Fdatasheets%2F4097459.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MANUFACTURER" "Analog Devices"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MPN" "ADXL372BCCZ-RL"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "PARTREV" "B"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Package" "LGA -16 Analog Devices"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "SOURCE_URL" "https://www.snapeda.com/parts/ADXL372BCCZ-RL/Analog+Devices/view-part/"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "STANDARD" "IPC-7351B"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(symbol "ADXL372BCCZ-RL_0_0"
+				(rectangle
+					(start -12.7 -17.78)
+					(end 12.7 12.7)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin power_in line
+					(at 17.78 7.62 180)
+					(length 5.08)
+					(name "VDDI/O"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input clock
+					(at -17.78 2.54 0)
+					(length 5.08)
+					(name "SCLK"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -17.78 -2.54 0)
+					(length 5.08)
+					(name "MOSI/SDA"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at -17.78 -5.08 0)
+					(length 5.08)
+					(name "MISO"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input clock
+					(at -17.78 0 0)
+					(length 5.08)
+					(name "~{CS}/SCL"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 17.78 -2.54 180)
+					(length 5.08)
+					(name "INT2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 17.78 0 180)
+					(length 5.08)
+					(name "INT1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 17.78 -10.16 180)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 17.78 -12.7 180)
+					(length 5.08)
+					(name "GND__1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 17.78 10.16 180)
+					(length 5.08)
+					(name "VS"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 17.78 -15.24 180)
+					(length 5.08)
+					(name "GND__2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "16"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Custom:MMC5983MA"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -1722,10 +2086,22 @@
 		(uuid "0356d336-0bcc-400c-afdf-8a66920ed139")
 	)
 	(junction
+		(at 242.57 27.94)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "107a4fee-1962-43ae-aebd-fd21c6419956")
+	)
+	(junction
 		(at 205.74 81.28)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "417c51eb-ea6a-41f2-b7cd-a82f9c98641e")
+	)
+	(junction
+		(at 186.69 38.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5575799a-7f2c-4944-a098-eb3e98160f18")
 	)
 	(junction
 		(at 184.15 64.77)
@@ -1750,6 +2126,18 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "85d8d890-56ee-4f04-aa10-0fa1296cf693")
+	)
+	(junction
+		(at 241.3 50.8)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b852a7df-9efa-4eb3-9b75-59af5d29b758")
+	)
+	(junction
+		(at 241.3 53.34)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ca8964ab-48f6-4888-b0cf-0493b58c577b")
 	)
 	(no_connect
 		(at 199.39 78.74)
@@ -1803,6 +2191,14 @@
 		(at 191.77 138.43)
 		(uuid "c6a854e9-bd1c-47e4-ad5f-b6d926f86cf5")
 	)
+	(no_connect
+		(at 238.76 38.1)
+		(uuid "d20a6d98-8dc7-4f1e-945f-cbf5902327dc")
+	)
+	(no_connect
+		(at 238.76 40.64)
+		(uuid "e697bfbb-41f8-409d-a275-f7e09a5993c6")
+	)
 	(wire
 		(pts
 			(xy 88.9 82.55) (xy 90.17 82.55)
@@ -1845,6 +2241,16 @@
 	)
 	(wire
 		(pts
+			(xy 242.57 27.94) (xy 242.57 26.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1a4b0acf-7dae-4c11-a0de-94094244ef38")
+	)
+	(wire
+		(pts
 			(xy 184.15 93.98) (xy 184.15 95.25)
 		)
 		(stroke
@@ -1862,6 +2268,16 @@
 			(type default)
 		)
 		(uuid "26fe147c-8ff9-431a-a746-7e676ca963ee")
+	)
+	(wire
+		(pts
+			(xy 238.76 50.8) (xy 241.3 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "279afa79-f9e3-46ce-88af-0397b41abc66")
 	)
 	(wire
 		(pts
@@ -1885,6 +2301,16 @@
 	)
 	(wire
 		(pts
+			(xy 241.3 53.34) (xy 238.76 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3b250b22-518c-4fdc-9871-ac018df0b637")
+	)
+	(wire
+		(pts
 			(xy 92.71 82.55) (xy 90.17 82.55)
 		)
 		(stroke
@@ -1892,6 +2318,16 @@
 			(type default)
 		)
 		(uuid "49006f31-7252-4898-bba5-498e9130b687")
+	)
+	(wire
+		(pts
+			(xy 241.3 50.8) (xy 241.3 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "49d1784e-7cc0-404e-a44d-c46d0035da9f")
 	)
 	(wire
 		(pts
@@ -1935,6 +2371,16 @@
 	)
 	(wire
 		(pts
+			(xy 180.34 38.1) (xy 186.69 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6e35573b-78fa-4dab-8e5b-5e5d83c8300a")
+	)
+	(wire
+		(pts
 			(xy 158.75 107.95) (xy 156.21 107.95)
 		)
 		(stroke
@@ -1955,6 +2401,16 @@
 	)
 	(wire
 		(pts
+			(xy 242.57 30.48) (xy 242.57 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "85500243-dff2-4918-832d-f2a44268cc5f")
+	)
+	(wire
+		(pts
 			(xy 181.61 92.71) (xy 181.61 93.98)
 		)
 		(stroke
@@ -1962,6 +2418,16 @@
 			(type default)
 		)
 		(uuid "8dcd996c-210b-49fa-bbda-eff6c0254fab")
+	)
+	(wire
+		(pts
+			(xy 238.76 48.26) (xy 241.3 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "92ea89c5-00d1-433c-b083-cbe8f0aa6e96")
 	)
 	(wire
 		(pts
@@ -1975,6 +2441,16 @@
 	)
 	(wire
 		(pts
+			(xy 238.76 30.48) (xy 242.57 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "af9bfcc0-f81d-4b3d-8b3a-b537e6ffd75f")
+	)
+	(wire
+		(pts
 			(xy 134.62 106.68) (xy 132.08 106.68)
 		)
 		(stroke
@@ -1985,6 +2461,16 @@
 	)
 	(wire
 		(pts
+			(xy 241.3 48.26) (xy 241.3 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b910731c-ebb6-4cd2-ade2-0176850bbbe2")
+	)
+	(wire
+		(pts
 			(xy 186.69 93.98) (xy 186.69 92.71)
 		)
 		(stroke
@@ -1992,6 +2478,26 @@
 			(type default)
 		)
 		(uuid "c1d23074-9751-447d-ab05-ce377914d17a")
+	)
+	(wire
+		(pts
+			(xy 238.76 27.94) (xy 242.57 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d8f8f474-c483-4239-8e9b-b1dc0753ef2f")
+	)
+	(wire
+		(pts
+			(xy 186.69 38.1) (xy 203.2 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "db1431bf-c609-4455-8c78-8e3e63431ad9")
 	)
 	(wire
 		(pts
@@ -2303,6 +2809,54 @@
 			)
 		)
 	)
+	(global_label "MISO1"
+		(shape input)
+		(at 203.2 43.18 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "798686f0-787d-45b2-bebf-5133242b8811")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 194.4091 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "MOSI1"
+		(shape input)
+		(at 203.2 40.64 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "870147e4-29f5-450c-846a-c1c49bd46e78")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 194.4091 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "MOSI1"
 		(shape input)
 		(at 168.91 78.74 180)
@@ -2351,6 +2905,30 @@
 			)
 		)
 	)
+	(global_label "CS_ADXL"
+		(shape input)
+		(at 180.34 38.1 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "b348f621-50e7-4b35-9fae-68416e37e1b1")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 169.3115 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "MISO1"
 		(shape input)
 		(at 168.91 81.28 180)
@@ -2396,6 +2974,30 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+	)
+	(global_label "SCK1"
+		(shape input)
+		(at 203.2 35.56 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "f770222e-be4c-4fde-b39a-2a28c9e12ae1")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 195.2558 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 	)
@@ -2732,6 +3334,162 @@
 			(project "Larpotron"
 				(path "/74b1f722-69d3-4dce-994a-5fba2ac1def4/e7cedb98-c440-4749-891b-cd838482c617"
 					(reference "#PWR032")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 241.3 53.34 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "15261458-b941-4873-8617-8fe1f20140fd")
+		(property "Reference" "#PWR0103"
+			(at 241.3 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 241.3 58.42 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 241.3 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 241.3 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 241.3 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7dbd9a53-aafb-4a23-bf6a-e9d3b66aac36")
+		)
+		(instances
+			(project "Larpotron"
+				(path "/74b1f722-69d3-4dce-994a-5fba2ac1def4/e7cedb98-c440-4749-891b-cd838482c617"
+					(reference "#PWR0103")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 242.57 26.67 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1993c383-9f77-4675-8453-e403022522a8")
+		(property "Reference" "#PWR0102"
+			(at 242.57 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 242.57 21.59 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 242.57 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 242.57 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 242.57 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "06b5c248-3e81-4a5a-a577-c72138a6afd9")
+		)
+		(instances
+			(project "Larpotron"
+				(path "/74b1f722-69d3-4dce-994a-5fba2ac1def4/e7cedb98-c440-4749-891b-cd838482c617"
+					(reference "#PWR0102")
 					(unit 1)
 				)
 			)
@@ -3334,6 +4092,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+3.3V")
+		(at 186.69 30.48 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "81226d25-93f1-4df9-9c6a-4cd96cbb09b2")
+		(property "Reference" "#PWR0104"
+			(at 186.69 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 186.69 25.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 186.69 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 186.69 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 186.69 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "664a8225-b2e3-4545-b4b6-3c228bbd29d0")
+		)
+		(instances
+			(project "Larpotron"
+				(path "/74b1f722-69d3-4dce-994a-5fba2ac1def4/e7cedb98-c440-4749-891b-cd838482c617"
+					(reference "#PWR0104")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "BMP-581:BMP581")
 		(at 168.91 83.82 0)
 		(unit 1)
@@ -3515,6 +4351,142 @@
 			(project "Larpotron"
 				(path "/74b1f722-69d3-4dce-994a-5fba2ac1def4/e7cedb98-c440-4749-891b-cd838482c617"
 					(reference "U4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 186.69 34.29 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "82e6341a-85ba-444c-9f5c-a373bef9bc9f")
+		(property "Reference" "R31"
+			(at 192.278 35.814 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10K"
+			(at 192.278 33.274 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 188.468 34.29 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 186.69 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 186.69 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DigiKey" "311-10.0KLRCT-ND"
+			(at 54.61 -68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" "603-RC0402FR-0710KL"
+			(at 54.61 -68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" "Yageo"
+			(at 54.61 -68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "RC0402FR-0710KL"
+			(at 54.61 -68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2902636"
+			(at 54.61 -68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "4db0ad1f-e862-4995-b4ce-48c564e45409")
+		)
+		(pin "1"
+			(uuid "22521c61-5081-4507-bb25-57a91f72aecb")
+		)
+		(instances
+			(project "Larpotron"
+				(path "/74b1f722-69d3-4dce-994a-5fba2ac1def4/e7cedb98-c440-4749-891b-cd838482c617"
+					(reference "R31")
 					(unit 1)
 				)
 			)
@@ -3755,7 +4727,7 @@
 				)
 			)
 		)
-		(property "Value" "10uF"
+		(property "Value" "10uF 10V"
 			(at 163.322 171.704 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3787,7 +4759,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "Unpolarized capacitor 10V X5R"
 			(at 168.91 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -3798,7 +4770,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "1276-CL10A106KP8NNNC-ND"
+		(property "DigiKey" "490-13227-1-ND"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -3809,7 +4781,7 @@
 				)
 			)
 		)
-		(property "Mouser Part Number" "187-CL10A106KP8NNNC"
+		(property "Mouser Part Number" "81-GRM155R61A106ME4D"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -3820,7 +4792,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" "Samsung Electro-Mechanics"
+		(property "Manufacturer_Name" "Murata Electronics"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -3831,7 +4803,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "CL10A106KP8NNNC"
+		(property "Manufacturer_Part_Number" "GRM155R61A106ME44D"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -3842,7 +4814,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C19702"
+		(property "LCSC" "C90965"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -4135,6 +5107,200 @@
 			(project "Larpotron"
 				(path "/74b1f722-69d3-4dce-994a-5fba2ac1def4/e7cedb98-c440-4749-891b-cd838482c617"
 					(reference "R6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Custom:ADXL372BCCZ-RL")
+		(at 220.98 38.1 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d9d448c3-daf3-4cdc-b580-f298956e03e2")
+		(property "Reference" "U8"
+			(at 220.98 20.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "ADXL372BCCZ-RL"
+			(at 220.98 22.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Custom:PQFN50P322X300X114-16N"
+			(at 220.98 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" "https://analytics.oemsecrets.com/main.php?p=ADXL372BCCZ-RL&m=Analog%20Devices&q=3661&n=Newark&table=api&media=datasheet&source=snapeda&event_link=http%3A%2F%2Fwww.farnell.com%2Fdatasheets%2F4097459.pdf"
+			(at 220.98 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Description" "Micropower, 3-Axis, ±200 g Digital Output, MEMS"
+			(at 220.98 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "DATASHEET_URL" "https://analytics.oemsecrets.com/main.php?p=ADXL372BCCZ-RL&m=Analog%20Devices&q=3661&n=Newark&table=api&media=datasheet&source=snapeda&event_link=http%3A%2F%2Fwww.farnell.com%2Fdatasheets%2F4097459.pdf"
+			(at 220.98 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "Analog Devices"
+			(at 220.98 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MPN" "ADXL372BCCZ-RL"
+			(at 220.98 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "PARTREV" "B"
+			(at 220.98 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Package" "LGA -16 Analog Devices"
+			(at 220.98 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/ADXL372BCCZ-RL/Analog+Devices/view-part/"
+			(at 220.98 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "STANDARD" "IPC-7351B"
+			(at 220.98 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(pin "12"
+			(uuid "eadaf159-65f4-4d69-ba69-00afd17963a5")
+		)
+		(pin "9"
+			(uuid "dcbd2d02-b2e7-4b3f-b134-13423adfb494")
+		)
+		(pin "16"
+			(uuid "1639b361-7a47-4b1b-9a3a-5810ae0bc257")
+		)
+		(pin "4"
+			(uuid "dae12c49-133a-4cdf-8fe7-17bd27e4e3d3")
+		)
+		(pin "1"
+			(uuid "82dc205e-f852-4336-85cc-08f7e3ee5562")
+		)
+		(pin "6"
+			(uuid "e4983386-b13e-4ffd-b720-0fbd146ae644")
+		)
+		(pin "14"
+			(uuid "908e9945-db79-4f21-aac0-145e477a2cca")
+		)
+		(pin "8"
+			(uuid "8ddde09c-1136-4e5c-bef9-2619c6549fbb")
+		)
+		(pin "11"
+			(uuid "c45aee51-e834-4326-b8dd-48dc46ffe085")
+		)
+		(pin "7"
+			(uuid "a29b294a-e279-4879-b46c-21740b57a088")
+		)
+		(pin "13"
+			(uuid "838bcd8d-cac5-4b59-9f8c-c03c6cfbd860")
+		)
+		(instances
+			(project "Larpotron"
+				(path "/74b1f722-69d3-4dce-994a-5fba2ac1def4/e7cedb98-c440-4749-891b-cd838482c617"
+					(reference "U8")
 					(unit 1)
 				)
 			)

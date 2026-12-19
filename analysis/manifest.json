@@ -1,7 +1,7 @@
 {
   "version": 1,
   "project": "Larpotron.kicad_pro",
-  "current": "2026-11-23_1020",
+  "current": "2026-11-26_2131",
   "runs": {
     "2026-11-15_2040": {
       "source_hashes": {
@@ -407,6 +407,64 @@
         "schematic": "analyze_schematic.py Larpotron.kicad_sch"
       },
       "generated": "2026-11-23T10:20:13+01:00",
+      "pinned": false
+    },
+    "2026-11-26_2130": {
+      "source_hashes": {
+        "Larpotron.kicad_sch": "sha256:9599657c8c14b5db7a5dd15e439ec530f8bf3a00b527cda23fd8003bc4e36a7a"
+      },
+      "outputs": {
+        "schematic": "schematic.json",
+        "spice": "spice.json",
+        "pcb": "pcb.json",
+        "cross_analysis": "cross_analysis.json",
+        "thermal": "thermal.json",
+        "emc": "emc.json",
+        "gerber": "gerber.json"
+      },
+      "scripts": {
+        "schematic": "analyze_schematic.py Larpotron.kicad_sch"
+      },
+      "generated": "2026-11-26T21:30:49+01:00",
+      "pinned": false
+    },
+    "2026-11-26_2130-2": {
+      "source_hashes": {
+        "Larpotron.kicad_pcb": "sha256:e8e59608d470e1daa75bac45e733a655d1e72ba6c996ad24b10065a542045d90"
+      },
+      "outputs": {
+        "schematic": "schematic.json",
+        "spice": "spice.json",
+        "pcb": "pcb.json",
+        "cross_analysis": "cross_analysis.json",
+        "thermal": "thermal.json",
+        "emc": "emc.json",
+        "gerber": "gerber.json"
+      },
+      "scripts": {
+        "pcb": "analyze_pcb.py Larpotron.kicad_pcb"
+      },
+      "generated": "2026-11-26T21:31:03+01:00",
+      "pinned": false
+    },
+    "2026-11-26_2131": {
+      "source_hashes": {
+        "schematic.json": "sha256:e6b43e6229b72f0c9eb3e5d348bbb4c4b53da7bdb93c3cb59b3ac4fd78a17bca",
+        "pcb.json": "sha256:73d31e228a05f531dcd32f317015373b0a02f2c25b72a5dacbe6e69ec9682f39"
+      },
+      "outputs": {
+        "schematic": "schematic.json",
+        "spice": "spice.json",
+        "pcb": "pcb.json",
+        "cross_analysis": "cross_analysis.json",
+        "thermal": "thermal.json",
+        "emc": "emc.json",
+        "gerber": "gerber.json"
+      },
+      "scripts": {
+        "emc": "analyze_emc.py"
+      },
+      "generated": "2026-11-26T21:31:04+01:00",
       "pinned": false
     }
   }
